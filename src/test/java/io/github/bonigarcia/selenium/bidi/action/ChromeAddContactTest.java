@@ -36,6 +36,7 @@ class ChromeAddContactTest {
     private static final String LOGIN_BUTTON = "//a[text()='Log In']";
     private static final String USERNAME_INPUT = "//input[contains(@name,'username')]";
     private static final String PASSWORD_INPUT = "//input[contains(@name,'password')]";
+    private static final String LANDING_PAGE_LOGIN_BUTTON = "//button[text()='Log In']";
 
 
     WebDriver driver;
@@ -52,22 +53,24 @@ class ChromeAddContactTest {
     void test()  {
 
         driver.get(
-                "https://qa.devtest.reservecloud.com/mfa/DEV:Ozarks");
-        WebElement loginButton = driver.findElement(By.xpath(LOGIN_BUTTON));
+                "https://qa.devtest.reservecloud.com");
+        String username = "";
+        String password = "";
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-
-        loginButton.click();
-        String username = "TUzukT";
-        String password = "#Automation1234*1";
-
         WebElement userNameInput = wait.until(
                 ExpectedConditions.visibilityOfElementLocated(By.xpath(USERNAME_INPUT)));
+        userNameInput.sendKeys(username);
+        WebElement loginButton = driver.findElement(By.xpath(LANDING_PAGE_LOGIN_BUTTON));
+
+        loginButton.click();
+
+
+
 
         WebElement passwordInput = driver.findElement(By.xpath(PASSWORD_INPUT));
 
         WebElement SignInButton = driver.findElement(By.xpath(SIGN_IN));
 
-        userNameInput.sendKeys(username);
         passwordInput.sendKeys(password);
         SignInButton.click();
         wait.until(
