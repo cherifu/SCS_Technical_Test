@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="1" failures="0" name="Add Contact" skipped="0" tests="1" time="24.28" timestamp="2026-07-14 02:48:42"><testcase name="User logs in and navigates to Contacts"><error message="Expected condition failed: waiting for HomePage.homePageText to be displayed (tried for 5 second(s) with 100 milliseconds interval)&#10;Build info: version: '4.28.1', revision: '73f5ad48a2'&#10;System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'&#10;Driver info: driver.version: unknown" type="org.openqa.selenium.NoSuchElementException">Expected condition failed: waiting for HomePage.homePageText to be displayed (tried for 5 second(s) with 100 milliseconds interval)
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: driver.version: unknown</error><system-err>Expected condition failed: waiting for HomePage.homePageText to be displayed (tried for 5 second(s) with 100 milliseconds interval)
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: driver.version: unknown&#13;
+com.scs.test.pages.HomePage.waitForHomePageToLoad(HomePage.java:28)&#13;
+com.scs.test.steps.NavigationSteps.verifyHomePageIsDisplayed(NavigationSteps.java:20)&#13;
+com.scs.test.stepdefinitions.ContactStepDefinitions.theHomePageShouldBeDisplayed(ContactStepDefinitions.java:36)&#13;
+✽.the home page should be displayed(classpath:features/contacts/add_contact.feature:10)&#13;
+</system-err></testcase></testsuite>

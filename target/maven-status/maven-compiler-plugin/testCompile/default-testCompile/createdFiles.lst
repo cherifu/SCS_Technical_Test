@@ -1,0 +1,8 @@
+com\scs\test\pages\HomePage.class
+com\scs\test\steps\LoginSteps.class
+com\scs\test\steps\NavigationSteps.class
+com\scs\test\pages\BasePage.class
+com\scs\test\pages\ContactsPage.class
+com\scs\test\runner\TestSuite.class
+com\scs\test\pages\LoginPage.class
+com\scs\test\stepdefinitions\ContactStepDefinitions.class

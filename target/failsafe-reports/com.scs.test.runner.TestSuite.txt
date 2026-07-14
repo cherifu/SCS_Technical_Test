@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.scs.test.runner.TestSuite
+-------------------------------------------------------------------------------
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 29.75 s -- in com.scs.test.runner.TestSuite

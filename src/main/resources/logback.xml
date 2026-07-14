@@ -6,14 +6,11 @@
         </encoder>
     </appender>
 
-    <logger name="io.github.bonigarcia" level="DEBUG" />
-    <logger name="io" level="WARN" />
-    <logger name="org" level="WARN" />
-    <logger name="com" level="WARN" />
-    <logger name="io.javalin" level="OFF" />
+    <logger name="com.scs.test" level="DEBUG" />
+    <logger name="net.serenitybdd" level="INFO" />
+    <logger name="org.openqa.selenium" level="WARN" />
 
     <root level="INFO">
         <appender-ref ref="STDOUT" />
     </root>
-
 </configuration>
